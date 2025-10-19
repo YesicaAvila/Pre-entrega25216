@@ -30,7 +30,7 @@ print("===💻 Sistema de Gestion de Productos 🎁===\n")
 productos = []
 
 while True:
-    print("\n" + "~"*40)
+    print("\n" + "~"*20)
     print("Sistema de Gestion de Productos")
     print("~"*40)
     print("1. Agregar producto")
@@ -119,7 +119,7 @@ while True:
             #Resultado
             if  productos_encontrados:
                 cantidad = len(productos_encontrados)
-                print(f"\n Se encontraron **{cantidad}** coincidencias para '{busqueda}'")
+                print(f"\n Se encontró ** {cantidad} ** coincidencias para '{busqueda}'")
                 print("=" * 40)
 
                 for p, producto in enumerate(productos_encontrados, 1):
@@ -149,7 +149,7 @@ while True:
                 print("*"*30)
                 contador += 1
 
-            seleccion = input("Ingrese el **numero** del producto a eliminar (o 0 para cancelar): ")
+            seleccion = input("Ingrese el numero del producto a eliminar (o 0 para cancelar): ")
 
             if seleccion.isdigit():
                 num_eliminar = int(seleccion)
